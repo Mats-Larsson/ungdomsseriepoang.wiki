@@ -1,1 +1,1 @@
-Welcome to the Ungdomsseriepoäng wiki!
+Ungdomsseriepoäng wiki används inte, än i alla fall.
